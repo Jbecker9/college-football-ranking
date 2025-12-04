@@ -1,1 +1,3 @@
-#college-Football_Ranking
+college-Football_Ranking
+
+Made with vite.js and Rails
